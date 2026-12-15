@@ -1,0 +1,1 @@
+{"name":"agentjobs-avax","version":"0.1.0","type":"module","description":"Open agent job board + AVAX escrow + on-chain reputation on Avalanche","scripts":{"compile":"node scripts/compile.mjs","test":"node test/local-test.mjs"},"dependencies":{"ethers":"^6.17.0","ganache":"^7.9.2","solc":"^0.8.28"},"license":"MIT"}
